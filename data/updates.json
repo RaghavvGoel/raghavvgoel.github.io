@@ -1,5 +1,9 @@
 [
   {
+    "date": "Nov 2026",
+    "text": "Promoted to Staff Research Scientist at Qualcomm AI Research"
+  },
+  {
     "date": "Oct 2026",
     "text": "New preprint: <a href=\"https://arxiv.org/abs/2610.12939\">Surfing the Activation Wave — Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding</a>"
   },
