@@ -1,11 +1,19 @@
 [
   {
+    "date": "Dec 2026",
+    "text": "Presenting <a href=\"https://arxiv.org/abs/2610.12939\">Surfing the Activation Wave</a> at NeurIPS 2026, Paris"
+  },
+  {
     "date": "Nov 2026",
     "text": "Promoted to Staff Research Scientist at Qualcomm AI Research"
   },
   {
     "date": "Oct 2026",
     "text": "New preprint: <a href=\"https://arxiv.org/abs/2610.12939\">Surfing the Activation Wave — Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding</a>"
+  },
+  {
+    "date": "Jul 2026",
+    "text": "Presented <a href=\"https://proceedings.mlr.press/v306/goel26a.html\">ESP</a>, <a href=\"https://proceedings.mlr.press/v306/qin26c.html\">ConFu</a>, and <a href=\"https://arxiv.org/abs/2509.18085\">Spiffy</a> (accelerating dLLMs) at ICML 2026, Seoul"
   },
   {
     "date": "May 2026",
